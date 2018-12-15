@@ -1,0 +1,3 @@
+# Velkommen til VoresWebshop Wiki-siderne!
+
+Det kan vi også bruge til at strukturere dokumentation. For meget af alting er lige tilpas...
